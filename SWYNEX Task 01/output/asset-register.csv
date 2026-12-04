@@ -1,0 +1,4 @@
+asset,total_events,services,severity,event_types,decisions,owner
+LAB-01,8,"Consultation, Installation","high, low, medium","access_denied, configuration_change, login","allow, deny, review",Not provided
+LAB-02,10,"Consultation, Installation, Repair","high, low","access_denied, configuration_change, login","allow, deny, review",Not provided
+LAB-03,6,"Installation, Repair","high, low, medium","access_denied, configuration_change, login","allow, deny, review",Not provided
